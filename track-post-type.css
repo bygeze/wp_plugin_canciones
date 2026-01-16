@@ -1,0 +1,41 @@
+/* Custom styles for Track details meta box */
+#track_details p {
+    margin-bottom: 15px;
+}
+
+#track_details label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+#track_details input[type="text"],
+#track_details input[type="number"],
+#track_details input[type="url"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+#track_details input[type="text"]:focus,
+#track_details input[type="number"]:focus,
+#track_details input[type="url"]:focus {
+    border-color: #0073aa;
+    outline: none;
+}
+
+/* Styling the title and artist fields differently */
+#track_artist {
+    background-color: #f7f7f7;
+}
+
+#track_year {
+    background-color: #f7f7f7;
+}
+
+#track_youtube,
+#track_spotify {
+    background-color: #e8f0fe;
+}
